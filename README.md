@@ -1,7 +1,7 @@
 ﻿
 ---
 
-## 📄 Project Description(Use Test.py)
+## 📄 Project Description(Use test.py)
 
 This project is a **Python-based Instagram scraper** designed to collect **Reels metadata associated with a specific audio track**.
 Using **Selenium with an authenticated Chrome profile**, the script navigates Instagram’s audio page, dynamically discovers Reel URLs, and reliably extracts detailed metadata directly from Instagram’s **embedded GraphQL JSON data**.
@@ -47,6 +47,7 @@ The collected data is exported into a **CSV file** in a clean, structured format
 * Intended for **educational and research purposes**
 
 ---
+
 
 
 
